@@ -1,0 +1,689 @@
+{
+  "assets": [
+    {
+      "id": 1,
+      "name": "Primary Logo – Horizontal",
+      "type": "logo",
+      "tags": [
+        "logo",
+        "horizontal",
+        "primary",
+        "brand",
+        "full color",
+        "lockup"
+      ],
+      "colors": [
+        "#1A1A2E",
+        "#E94560"
+      ],
+      "preview": "logo-horizontal",
+      "fileType": "SVG",
+      "size": "24KB",
+      "date": "2024-01",
+      "description": "Full horizontal lockup of the primary brand logo. Use on light backgrounds for maximum impact."
+    },
+    {
+      "id": 2,
+      "name": "Primary Logo – Stacked",
+      "type": "logo",
+      "tags": [
+        "logo",
+        "stacked",
+        "primary",
+        "brand",
+        "square",
+        "centered"
+      ],
+      "colors": [
+        "#1A1A2E",
+        "#E94560"
+      ],
+      "preview": "logo-stacked",
+      "fileType": "SVG",
+      "size": "18KB",
+      "date": "2024-01",
+      "description": "Stacked version of the primary brand logo. Ideal for square placements and social media profiles."
+    },
+    {
+      "id": 3,
+      "name": "Logo – White Reversed",
+      "type": "logo",
+      "tags": [
+        "logo",
+        "white",
+        "reversed",
+        "dark background",
+        "negative",
+        "inverted"
+      ],
+      "colors": [
+        "#FFFFFF"
+      ],
+      "preview": "logo-white",
+      "fileType": "SVG",
+      "size": "18KB",
+      "date": "2024-01",
+      "description": "White reversed logo for use on dark or colored backgrounds."
+    },
+    {
+      "id": 4,
+      "name": "Logo Mark Only",
+      "type": "logo",
+      "tags": [
+        "logo",
+        "icon",
+        "mark",
+        "favicon",
+        "app icon",
+        "small",
+        "symbol"
+      ],
+      "colors": [
+        "#E94560"
+      ],
+      "preview": "logomark",
+      "fileType": "SVG",
+      "size": "8KB",
+      "date": "2024-01",
+      "description": "Standalone logo mark without wordmark. Use when the logo is very small or already established."
+    },
+    {
+      "id": 5,
+      "name": "Hero Banner – Dark",
+      "type": "banner",
+      "tags": [
+        "banner",
+        "hero",
+        "dark",
+        "homepage",
+        "web",
+        "large format",
+        "website"
+      ],
+      "colors": [
+        "#1A1A2E",
+        "#E94560",
+        "#FFFFFF"
+      ],
+      "preview": "hero-dark",
+      "fileType": "PNG",
+      "size": "340KB",
+      "date": "2024-03",
+      "description": "Dark-themed hero banner for homepage and landing pages. 1920×600px."
+    },
+    {
+      "id": 6,
+      "name": "Hero Banner – Light",
+      "type": "banner",
+      "tags": [
+        "banner",
+        "hero",
+        "light",
+        "homepage",
+        "web",
+        "clean",
+        "website"
+      ],
+      "colors": [
+        "#F5F5F0",
+        "#1A1A2E",
+        "#E94560"
+      ],
+      "preview": "hero-light",
+      "fileType": "PNG",
+      "size": "280KB",
+      "date": "2024-03",
+      "description": "Light-themed hero banner for clean, minimal homepage designs. 1920×600px."
+    },
+    {
+      "id": 7,
+      "name": "LinkedIn Cover Photo",
+      "type": "banner",
+      "tags": [
+        "banner",
+        "linkedin",
+        "social",
+        "cover",
+        "professional",
+        "profile"
+      ],
+      "colors": [
+        "#1A1A2E",
+        "#E94560"
+      ],
+      "preview": "linkedin",
+      "fileType": "PNG",
+      "size": "190KB",
+      "date": "2024-02",
+      "description": "LinkedIn company and personal profile cover photo. 1584×396px, optimized for LinkedIn."
+    },
+    {
+      "id": 8,
+      "name": "Twitter / X Header",
+      "type": "banner",
+      "tags": [
+        "banner",
+        "twitter",
+        "x",
+        "social",
+        "header",
+        "cover",
+        "profile"
+      ],
+      "colors": [
+        "#1A1A2E",
+        "#E94560"
+      ],
+      "preview": "twitter-header",
+      "fileType": "PNG",
+      "size": "160KB",
+      "date": "2024-02",
+      "description": "Twitter / X profile header image. 1500×500px."
+    },
+    {
+      "id": 9,
+      "name": "Brand Color Palette",
+      "type": "guideline",
+      "tags": [
+        "colors",
+        "palette",
+        "brand",
+        "guidelines",
+        "swatches",
+        "hex codes",
+        "color system"
+      ],
+      "colors": [
+        "#E94560",
+        "#1A1A2E",
+        "#F5F5F0",
+        "#4A90D9"
+      ],
+      "preview": "colors",
+      "fileType": "PDF",
+      "size": "2.1MB",
+      "date": "2024-01",
+      "description": "Complete brand color palette with hex, RGB, CMYK, and Pantone values."
+    },
+    {
+      "id": 10,
+      "name": "Typography System",
+      "type": "guideline",
+      "tags": [
+        "typography",
+        "fonts",
+        "type",
+        "brand",
+        "guidelines",
+        "headings",
+        "body",
+        "typeface"
+      ],
+      "colors": [
+        "#1A1A2E"
+      ],
+      "preview": "type",
+      "fileType": "PDF",
+      "size": "1.8MB",
+      "date": "2024-01",
+      "description": "Brand typography guide covering primary and secondary typefaces, weights, sizes, and usage rules."
+    },
+    {
+      "id": 11,
+      "name": "Brand Guidelines – Full Deck",
+      "type": "guideline",
+      "tags": [
+        "brand",
+        "guidelines",
+        "full",
+        "complete",
+        "deck",
+        "rules",
+        "usage",
+        "manual",
+        "style guide"
+      ],
+      "colors": [
+        "#1A1A2E",
+        "#E94560"
+      ],
+      "preview": "guidelines",
+      "fileType": "PDF",
+      "size": "8.4MB",
+      "date": "2024-01",
+      "description": "The complete brand guidelines document covering all brand elements, rules, and do's and don'ts."
+    },
+    {
+      "id": 12,
+      "name": "Instagram Post – Square",
+      "type": "social",
+      "tags": [
+        "instagram",
+        "social",
+        "square",
+        "post",
+        "1x1",
+        "feed",
+        "1080x1080"
+      ],
+      "colors": [
+        "#1A1A2E",
+        "#E94560"
+      ],
+      "preview": "ig-square",
+      "fileType": "PNG",
+      "size": "210KB",
+      "date": "2024-04",
+      "description": "Branded square post template for Instagram feed. 1080×1080px."
+    },
+    {
+      "id": 13,
+      "name": "Instagram Story Template",
+      "type": "social",
+      "tags": [
+        "instagram",
+        "story",
+        "social",
+        "vertical",
+        "9x16",
+        "template",
+        "reels"
+      ],
+      "colors": [
+        "#E94560",
+        "#1A1A2E"
+      ],
+      "preview": "ig-story",
+      "fileType": "PNG",
+      "size": "280KB",
+      "date": "2024-04",
+      "description": "Branded Instagram Story template. 1080×1920px, 9:16 aspect ratio."
+    },
+    {
+      "id": 14,
+      "name": "Email Header Template",
+      "type": "template",
+      "tags": [
+        "email",
+        "header",
+        "template",
+        "newsletter",
+        "marketing",
+        "campaign"
+      ],
+      "colors": [
+        "#1A1A2E",
+        "#E94560"
+      ],
+      "preview": "email-header",
+      "fileType": "PNG",
+      "size": "95KB",
+      "date": "2024-03",
+      "description": "Branded email header for newsletters and marketing campaigns. 600px wide."
+    },
+    {
+      "id": 15,
+      "name": "Presentation Template",
+      "type": "template",
+      "tags": [
+        "presentation",
+        "slides",
+        "deck",
+        "template",
+        "powerpoint",
+        "pitch",
+        "keynote"
+      ],
+      "colors": [
+        "#1A1A2E",
+        "#E94560",
+        "#F5F5F0"
+      ],
+      "preview": "slides",
+      "fileType": "PPTX",
+      "size": "4.2MB",
+      "date": "2024-02",
+      "description": "Master presentation template with title, content, and section slides. Compatible with PowerPoint and Keynote."
+    },
+    {
+      "id": 16,
+      "name": "Business Card – Front",
+      "type": "print",
+      "tags": [
+        "business card",
+        "print",
+        "front",
+        "contact",
+        "card",
+        "stationery"
+      ],
+      "colors": [
+        "#1A1A2E",
+        "#E94560"
+      ],
+      "preview": "biz-front",
+      "fileType": "PDF",
+      "size": "1.1MB",
+      "date": "2024-02",
+      "description": "Print-ready business card front design. 3.5×2in at 300dpi with bleed."
+    },
+    {
+      "id": 17,
+      "name": "Favicon Package",
+      "type": "logo",
+      "tags": [
+        "favicon",
+        "icon",
+        "browser",
+        "tab",
+        "small",
+        "16x16",
+        "32x32",
+        "ico"
+      ],
+      "colors": [
+        "#E94560"
+      ],
+      "preview": "favicon",
+      "fileType": "ZIP",
+      "size": "42KB",
+      "date": "2024-01",
+      "description": "Complete favicon package: .ico, 16×16, 32×32, 64×64, and Apple touch icon."
+    },
+    {
+      "id": 18,
+      "name": "App Icon – iOS / Android",
+      "type": "logo",
+      "tags": [
+        "app icon",
+        "mobile",
+        "ios",
+        "android",
+        "store",
+        "app",
+        "square"
+      ],
+      "colors": [
+        "#E94560",
+        "#1A1A2E"
+      ],
+      "preview": "app-icon",
+      "fileType": "PNG",
+      "size": "88KB",
+      "date": "2024-02",
+      "description": "App store icon compliant with iOS and Android guidelines. 1024×1024px."
+    },
+    {
+      "id": 19,
+      "name": "Pattern – Geometric",
+      "type": "texture",
+      "tags": [
+        "pattern",
+        "background",
+        "texture",
+        "geometric",
+        "repeating",
+        "brand",
+        "tile"
+      ],
+      "colors": [
+        "#1A1A2E",
+        "#E94560"
+      ],
+      "preview": "pattern",
+      "fileType": "SVG",
+      "size": "12KB",
+      "date": "2024-03",
+      "description": "Seamlessly tiling brand pattern for backgrounds, packaging, and decorative use."
+    },
+    {
+      "id": 20,
+      "name": "Photo Style Guide",
+      "type": "guideline",
+      "tags": [
+        "photography",
+        "photo",
+        "style",
+        "imagery",
+        "mood",
+        "guidelines",
+        "visual"
+      ],
+      "colors": [
+        "#F5F5F0",
+        "#1A1A2E"
+      ],
+      "preview": "photo-guide",
+      "fileType": "PDF",
+      "size": "5.6MB",
+      "date": "2024-01",
+      "description": "Photography style guide covering subject matter, lighting, color grading, and composition rules."
+    },
+    {
+      "id": 21,
+      "name": "UI Icon Set – Basics",
+      "type": "icons",
+      "tags": [
+        "icons",
+        "ui",
+        "interface",
+        "basic",
+        "set",
+        "outline",
+        "24px",
+        "svg"
+      ],
+      "colors": [
+        "#1A1A2E"
+      ],
+      "preview": "icon-set-ui",
+      "fileType": "SVG",
+      "size": "38KB",
+      "date": "2024-05",
+      "description": "24px outline icon set for UI use. Includes 40+ icons: home, search, settings, user, and more."
+    },
+    {
+      "id": 22,
+      "name": "Social Media Icon Pack",
+      "type": "icons",
+      "tags": [
+        "icons",
+        "social media",
+        "instagram",
+        "twitter",
+        "linkedin",
+        "facebook",
+        "youtube",
+        "tiktok"
+      ],
+      "colors": [
+        "#1A1A2E",
+        "#E94560"
+      ],
+      "preview": "icon-set-social",
+      "fileType": "SVG",
+      "size": "22KB",
+      "date": "2024-05",
+      "description": "Branded social media icons matching brand identity. All major platforms included."
+    },
+    {
+      "id": 23,
+      "name": "Navigation Arrow Icons",
+      "type": "icons",
+      "tags": [
+        "icons",
+        "arrows",
+        "navigation",
+        "chevron",
+        "direction",
+        "ui"
+      ],
+      "colors": [
+        "#1A1A2E"
+      ],
+      "preview": "icon-arrows",
+      "fileType": "SVG",
+      "size": "8KB",
+      "date": "2024-05",
+      "description": "Directional and navigation arrow icon set in multiple weights."
+    },
+    {
+      "id": 24,
+      "name": "Hero Illustration – Abstract",
+      "type": "illustrations",
+      "tags": [
+        "illustration",
+        "hero",
+        "abstract",
+        "background",
+        "decorative",
+        "geometric"
+      ],
+      "colors": [
+        "#E94560",
+        "#1A1A2E",
+        "#4A90D9"
+      ],
+      "preview": "illus-hero",
+      "fileType": "SVG",
+      "size": "64KB",
+      "date": "2024-06",
+      "description": "Abstract hero illustration for landing pages and marketing materials. Scales infinitely."
+    },
+    {
+      "id": 25,
+      "name": "Empty State Illustration",
+      "type": "illustrations",
+      "tags": [
+        "illustration",
+        "empty state",
+        "no results",
+        "ui",
+        "placeholder",
+        "friendly"
+      ],
+      "colors": [
+        "#E94560",
+        "#F5F5F0"
+      ],
+      "preview": "illus-empty",
+      "fileType": "SVG",
+      "size": "28KB",
+      "date": "2024-06",
+      "description": "Friendly illustration for empty states, 404 pages, and no-data scenarios."
+    },
+    {
+      "id": 26,
+      "name": "Onboarding Illustration Pack",
+      "type": "illustrations",
+      "tags": [
+        "illustration",
+        "onboarding",
+        "welcome",
+        "steps",
+        "walkthrough",
+        "ui",
+        "set"
+      ],
+      "colors": [
+        "#E94560",
+        "#1A1A2E",
+        "#4A90D9"
+      ],
+      "preview": "illus-onboarding",
+      "fileType": "SVG",
+      "size": "112KB",
+      "date": "2024-06",
+      "description": "Set of 4 illustrations for product onboarding flows and feature walkthroughs."
+    },
+    {
+      "id": 27,
+      "name": "Bar Chart Template",
+      "type": "charts",
+      "tags": [
+        "chart",
+        "bar chart",
+        "data",
+        "graph",
+        "visualization",
+        "infographic",
+        "report"
+      ],
+      "colors": [
+        "#E94560",
+        "#4A90D9",
+        "#1A1A2E"
+      ],
+      "preview": "chart-bar",
+      "fileType": "SVG",
+      "size": "18KB",
+      "date": "2024-07",
+      "description": "Brand-styled bar chart template for reports, decks, and marketing materials."
+    },
+    {
+      "id": 28,
+      "name": "Line Chart Template",
+      "type": "charts",
+      "tags": [
+        "chart",
+        "line chart",
+        "trend",
+        "graph",
+        "data",
+        "visualization",
+        "growth"
+      ],
+      "colors": [
+        "#E94560",
+        "#4A90D9"
+      ],
+      "preview": "chart-line",
+      "fileType": "SVG",
+      "size": "14KB",
+      "date": "2024-07",
+      "description": "Brand-styled line chart template showing trends and growth over time."
+    },
+    {
+      "id": 29,
+      "name": "Infographic Template",
+      "type": "charts",
+      "tags": [
+        "infographic",
+        "data",
+        "stats",
+        "numbers",
+        "visual",
+        "report",
+        "marketing"
+      ],
+      "colors": [
+        "#E94560",
+        "#1A1A2E",
+        "#4A90D9",
+        "#F5F5F0"
+      ],
+      "preview": "infographic",
+      "fileType": "PDF",
+      "size": "3.2MB",
+      "date": "2024-07",
+      "description": "Multi-section infographic template for showcasing stats and data visually."
+    },
+    {
+      "id": 30,
+      "name": "TD",
+      "type": "illustrations",
+      "tags": [
+        "coin",
+        "illustration"
+      ],
+      "colors": [
+        "#000000"
+      ],
+      "preview": "ethcoin.png",
+      "fileType": "PNG",
+      "size": "318.7KB",
+      "date": "2026-03",
+      "description": "Tiger data file"
+    }
+  ]
+}
